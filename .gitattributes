@@ -1,0 +1,5 @@
+# Normalización de saltos de línea para el código
+* text=auto
+
+# El dataset original se conserva byte a byte (huella SHA-256)
+data/raw/bank.xls -text

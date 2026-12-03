@@ -1,0 +1,17 @@
+# Compilados y salidas de ejecución
+target/
+logs/
+data/processed*/
+APDescription.txt
+MTPs-Main-Container.txt
+
+# Configuración del IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
